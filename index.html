@@ -738,7 +738,73 @@ window.addEventListener('scroll', function() {
     </div>
   </div>
 </section>
-<div class="pc-sau-banner" aria-hidden="true"></div>
+<section class="wisdom-section">
+    <div class="container-paco">
+        <span class="section-label-wisdom">TRI THỨC KHƠI NGUỒN TRÍ TUỆ</span>
+
+        <p class="wisdom-description">
+            "Mỗi cuốn sách của Thiện Nhân là một lần ngồi lại cùng cuộc đời, lắng nghe những điều bình thường mà sâu sắc. Không lý thuyết xa xôi, chỉ là những trải nghiệm thật được chắt lọc thành con chữ, để bạn nhận ra chính mình trong đó. Hãy đọc chậm thôi, từng trang một, để tâm được nghỉ ngơi và để lòng được dịu lại. Rồi một ngày, bình yên không còn là điều phải đi tìm, mà trở thành hơi thở hiện hữu trong từng khoảnh khắc đời thường."
+        </p>
+    </div>
+</section>
+
+<style>
+    /* KHỐI 3: TRI THỨC - TƯƠNG THÍCH MỌI THIẾT BỊ */
+    .wisdom-section {
+        padding: 60px 20px;
+        background-color: #ffffff;
+    }
+
+    .container-paco {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    /* TIÊU ĐỀ CĂN TRÁI VỚI CHỮ NỔI */
+    .section-label-wisdom {
+        font-family: 'Times New Roman', serif;
+        font-size: 1.6em;
+        color: #004a99;
+        text-transform: uppercase;
+        font-weight: bold;
+        letter-spacing: 2px;
+        display: block;
+        text-align: left;
+        margin-bottom: 30px;
+        border-left: 6px solid #004a99; 
+        padding-left: 15px;
+        line-height: 1.2;
+        /* Hiệu ứng chữ nổi */
+        text-shadow: 1px 1px 0px #c5c5c5, 2px 2px 2px rgba(0,0,0,0.15);
+    }
+
+    .wisdom-description {
+        font-family: 'Times New Roman', serif;
+        font-size: 1.25em;
+        line-height: 1.9;
+        text-align: justify;
+        color: #333;
+        text-indent: 40px;
+        margin: 0;
+    }
+
+    /* ĐIỀU CHỈNH TƯƠNG THÍCH MOBILE */
+    @media (max-width: 600px) {
+        .wisdom-section {
+            padding: 40px 15px;
+        }
+        .section-label-wisdom {
+            font-size: 1.15em;
+            letter-spacing: 1px;
+            padding-left: 10px;
+        }
+        .wisdom-description {
+            font-size: 1.1em;
+            text-indent: 25px;
+            line-height: 1.7;
+        }
+    }
+</style>
 
 <style>
 /* PHẦN 2: GIỮ NGUYÊN GỐC - KHÔNG THAY ĐỔI */
